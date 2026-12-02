@@ -2,3 +2,4 @@ ollama-data/
 .venv/
 data/
 .env
+.pytest_cache/

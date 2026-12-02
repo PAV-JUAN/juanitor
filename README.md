@@ -2,6 +2,8 @@
 
 A local AI assistant that watches my homelab server and tells me what broke and why.
 
+[![tests](https://github.com/PAV-JUAN/juanitor/actions/workflows/tests.yml/badge.svg)](https://github.com/PAV-JUAN/juanitor/actions/workflows/tests.yml)
+
 ## Why I built it
 
 I mostly wanted to test and play around with LLMs, and see what a small model
@@ -61,6 +63,8 @@ read any file. The rest of the system is read-only to it.
 
 Small models can hallucinate, so I couldn't just trust the answers. It took
 several rounds of testing to get explanations I could rely on.
+
+The parts that don't need the AI (alert memory, safety rules, log parsers) are covered by 25 automated tests that run on every push. I also broke the code on purpose once to make sure the tests actually catch it.
 
 **How I tested it:** I wrote realistic test scenarios (a full backup drive,
 an unplugged disk, a crashing container, a login from an unknown address...)
