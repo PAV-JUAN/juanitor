@@ -109,7 +109,7 @@ def check_crowdsec(db):
                                days=ATTACK_WINDOW_HOURS / 24)
     if change is not None:
         old = int(change[0])
-        recent = total - old if total >= old else total
+        recent = total - old if total >= old else None
 
     level = "ok"
     if recent is not None and recent >= ATTACK_URGENT:
